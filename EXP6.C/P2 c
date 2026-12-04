@@ -1,0 +1,23 @@
+/* Name: Shyam Limbasiya | Roll No: IT128 */
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    int i, count = 0;
+
+    printf("Enter a string: ");
+    scanf(" %[^\n]", str); // Read string including spaces
+
+    for (i = 0; str[i] != '\0'; i++) {
+        count++; // Count characters
+        if (str[i] >= 'a' && str[i] <= 'z') {
+            str[i] = str[i] - 32; // Lowercase to uppercase using ASCII
+        } else if (str[i] >= 'A' && str[i] <= 'Z') {
+            str[i] = str[i] + 32; // Uppercase to lowercase using ASCII
+        }
+    }
+
+    printf("Converted string: %s\n", str);
+    printf("Total characters: %d\n", count);
+    return 0;
+}
